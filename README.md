@@ -95,3 +95,34 @@ Pawarisa Rattanathianthong — Co-author
 ## Award Certificate
 
 ![AUCC 2025 Good Award](AUCC_Award-Cetificate.png)
+
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/pawarisa-rattanathianthong/Credit_card_fraud_detection.git
+cd Credit_card_fraud_detection
+```
+
+Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+## Running the Experiments
+
+Obtain the original credit card transaction dataset (`creditcard.csv`) and update the dataset path in the Python scripts before running.
+
+```bash
+python src/method1.py
+python src/medthod2.py
+python src/medthod3.py
+python src/medthod3_v.2.py
+```
+
+## Research Limitations
+
+The original SMOTE experiments applied oversampling before splitting the dataset, which may introduce data leakage. The original source code is preserved for research documentation. Further independent evaluation is required.
