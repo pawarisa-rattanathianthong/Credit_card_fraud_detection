@@ -94,8 +94,7 @@ Pawarisa Rattanathianthong — Co-author
 
 ## Award Certificate
 
-![AUCC 2025 Good Award](AUCC_Award-Cetificate.png)
-
+![AUCC 2025 Good Award](awards/AUCC_Award-Cetificate.png)
 
 ## Installation
 
